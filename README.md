@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Матвей — Fullstack-разработчик
 
-## Getting Started
+## 👨‍💻 Обо мне
 
-First, run the development server:
+Привет! Я Матвей из Амурской области. Мой путь в IT начался в мае 2026 года с полного нуля.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**Цель:** Стать Fullstack-разработчиком.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠 Технологии
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- JavaScript / TypeScript
+- React / Next.js
+- Node.js
+- PostgreSQL
+- TailwindCSS
+- Git / GitHub
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Мои проекты
 
-## Learn More
+| Проект | Описание |
+|--------|----------|
+| [Менеджер задач](https://github.com/VEYMK/learning-2026) | Консольное приложение на Node.js с сохранением в файл |
+| [Калькулятор](https://github.com/VEYMK/learning-2026) | Консольный калькулятор с историей операций |
+| [Сайт-визитка](https://github.com/VEYMK/portfolio) | Ты на нём! Сайт с неоновой тематикой и адаптивным дизайном |
 
-To learn more about Next.js, take a look at the following resources:
+## 📫 Контакты
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [GitHub](https://github.com/VEYMK)
+- [Telegram](https://t.me/VEYMK)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
